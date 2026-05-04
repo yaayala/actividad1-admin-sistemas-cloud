@@ -1,0 +1,5 @@
+✔ 'imagen.jpg' → '20260503-imagen.jpg'
+total 8
+-rw-r--r-- 1 yayala yayala   0 May  3 19:22 20260503-imagen.jpg
+-rw-r--r-- 1 yayala yayala 586 May  3 19:01 renombrar_jpg.sh
+-rw-r--r-- 1 yayala yayala  43 May  3 19:23 test.log

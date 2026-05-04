@@ -1,0 +1,5 @@
+✔ '/tmp/origen.txt' copiado sobre '/tmp/destino.txt'.
+Error: se requieren exactamente 2 parámetros.
+Uso: /home/yayala/unir/admin-sistemas-cloud/actividad1/copia_archivo/copia_archivo.sh <origen> <destino>
+Error: se requieren exactamente 2 parámetros.
+Uso: /home/yayala/unir/admin-sistemas-cloud/actividad1/copia_archivo/copia_archivo.sh <origen> <destino>
